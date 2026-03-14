@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nexus — The all-in-one platform that transforms the way teams collaborate, ship, and scale." />
+  <title>Nexus — Build Without Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header id="navbar">
+    <nav class="nav-container" role="navigation" aria-label="Main navigation">
+      <a href="#home" class="nav-logo" aria-label="Nexus home">
+        <span class="logo-icon" aria-hidden="true">⬡</span>Nexus
+      </a>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#pricing" class="btn btn-ghost">Log in</a>
+        <a href="#pricing" class="btn btn-primary">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-badge" data-reveal>
+          <span class="badge-dot" aria-hidden="true"></span>
+          Introducing Nexus 2.0 — Now in Beta
+        </div>
+        <h1 class="hero-title" data-reveal data-reveal-delay="1">
+          Build Without<br /><em>Limits.</em>
+        </h1>
+        <p class="hero-desc" data-reveal data-reveal-delay="2">
+          The all-in-one platform that transforms the way teams collaborate, ship features, and scale to millions — without the operational headache.
+        </p>
+        <div class="hero-cta" data-reveal data-reveal-delay="3">
+          <a href="#pricing" class="btn btn-primary btn-lg">
+            Try Nexus Free
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#features" class="btn btn-outline btn-lg">See How It Works</a>
+        </div>
+        <div class="hero-stats" data-reveal data-reveal-delay="4">
+          <div class="stat"><strong>50k+</strong><span>Active teams</span></div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat"><strong>99.9%</strong><span>Uptime SLA</span></div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat"><strong>4.9★</strong><span>Average rating</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal data-reveal-delay="2" aria-hidden="true">
+        <div class="hero-card hero-card-main">
+          <div class="card-header">
+            <span class="card-dot red"></span>
+            <span class="card-dot yellow"></span>
+            <span class="card-dot green"></span>
+            <span class="card-title-bar">nexus.app / dashboard</span>
+          </div>
+          <div class="card-body">
+            <div class="dash-metric">
+              <span class="metric-label">Deployments today</span>
+              <span class="metric-value">142</span>
+              <span class="metric-up">↑ 23%</span>
+            </div>
+            <div class="dash-bar-wrap">
+              <div class="dash-bar" style="--w:82%"></div>
+              <div class="dash-bar" style="--w:65%"></div>
+              <div class="dash-bar" style="--w:91%"></div>
+              <div class="dash-bar" style="--w:54%"></div>
+              <div class="dash-bar" style="--w:78%"></div>
+            </div>
+            <div class="dash-tags">
+              <span class="dash-tag green-tag">Production ●</span>
+              <span class="dash-tag blue-tag">Staging ●</span>
+              <span class="dash-tag orange-tag">Dev ●</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card hero-card-float hero-card-float-1">
+          <span class="float-icon">🚀</span>
+          <div>
+            <div class="float-title">Deployed!</div>
+            <div class="float-sub">v2.4.1 · 2s ago</div>
+          </div>
+        </div>
+        <div class="hero-card hero-card-float hero-card-float-2">
+          <span class="float-icon">⚡</span>
+          <div>
+            <div class="float-title">Build: 1.2s</div>
+            <div class="float-sub">98% faster</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#features" class="scroll-cta" aria-label="Scroll to features">
+        <span>Scroll</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- =================== FEATURES =================== -->
+    <section class="features" id="features" aria-labelledby="features-heading">
+      <div class="section-container">
+        <div class="section-header" data-reveal>
+          <p class="section-eyebrow">Why Nexus</p>
+          <h2 class="section-title" id="features-heading">Everything your team needs,<br />nothing it doesn't.</h2>
+          <p class="section-desc">Built for speed, scale, and sanity. Nexus gives your team the tools to move fast without breaking things.</p>
+        </div>
+
+        <div class="features-grid">
+
+          <article class="feature-card" data-reveal data-reveal-delay="1">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Blazing Fast Deploys</h3>
+            <p>Push code and see it live in under 2 seconds. Our edge network handles the rest, automatically optimising every release.</p>
+            <span class="feature-link">Learn more →</span>
+          </article>
+
+          <article class="feature-card" data-reveal data-reveal-delay="2">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Real-time Collaboration</h3>
+            <p>Your whole team works together — live. See changes, review code, and leave feedback without ever leaving the platform.</p>
+            <span class="feature-link">Learn more →</span>
+          </article>
+
+          <article class="feature-card" data-reveal data-reveal-delay="3">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Enterprise Security</h3>
+            <p>SOC 2 Type II certified. End-to-end encryption, role-based access control, and audit logs — because trust is non-negotiable.</p>
+            <span class="feature-link">Learn more →</span>
+          </article>
+
+          <article class="feature-card" data-reveal data-reveal-delay="4">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <h3>Auto-scaling Infrastructure</h3>
+            <p>Traffic spikes? No problem. Nexus scales your infrastructure in milliseconds, so you never sweat a viral moment again.</p>
+            <span class="feature-link">Learn more →</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== PRICING =================== -->
+    <section class="pricing" id="pricing" aria-labelledby="pricing-heading">
+      <div class="section-container">
+        <div class="section-header" data-reveal>
+          <p class="section-eyebrow">Pricing</p>
+          <h2 class="section-title" id="pricing-heading">Simple, transparent pricing.</h2>
+          <p class="section-desc">Start free, scale when you're ready. No hidden fees, no surprise bills.</p>
+        </div>
+
+        <div class="pricing-toggle" data-reveal>
+          <span class="toggle-label">Monthly</span>
+          <button class="toggle-switch" id="billingToggle" role="switch" aria-checked="false" aria-label="Toggle annual billing">
+            <span class="toggle-thumb"></span>
+          </button>
+          <span class="toggle-label">Annual <em class="save-badge">Save 20%</em></span>
+        </div>
+
+        <div class="pricing-grid">
+
+          <article class="pricing-card" data-reveal data-reveal-delay="1">
+            <div class="plan-header">
+              <p class="plan-name">Basic</p>
+              <div class="plan-price">
+                <span class="price-currency">$</span>
+                <span class="price-amount" data-monthly="0" data-annual="0">0</span>
+                <span class="price-period">/mo</span>
+              </div>
+              <p class="plan-tagline">Perfect for side projects &amp; indie devs.</p>
+            </div>
+            <ul class="plan-features" role="list">
+              <li><span class="check" aria-hidden="true">✓</span> 3 Projects</li>
+              <li><span class="check" aria-hidden="true">✓</span> 1GB Storage</li>
+              <li><span class="check" aria-hidden="true">✓</span> Community support</li>
+              <li><span class="check" aria-hidden="true">✓</span> Basic analytics</li>
+              <li class="disabled"><span aria-hidden="true">✗</span> Custom domains</li>
+              <li class="disabled"><span aria-hidden="true">✗</span> Team collaboration</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline plan-btn">Get Started Free</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured" data-reveal data-reveal-delay="2" aria-label="Recommended plan">
+            <div class="featured-badge" aria-label="Recommended">Most Popular</div>
+            <div class="plan-header">
+              <p class="plan-name">Pro</p>
+              <div class="plan-price">
+                <span class="price-currency">$</span>
+                <span class="price-amount" data-monthly="29" data-annual="23">29</span>
+                <span class="price-period">/mo</span>
+              </div>
+              <p class="plan-tagline">For growing teams that need more power.</p>
+            </div>
+            <ul class="plan-features" role="list">
+              <li><span class="check" aria-hidden="true">✓</span> Unlimited Projects</li>
+              <li><span class="check" aria-hidden="true">✓</span> 50GB Storage</li>
+              <li><span class="check" aria-hidden="true">✓</span> Priority support</li>
+              <li><span class="check" aria-hidden="true">✓</span> Advanced analytics</li>
+              <li><span class="check" aria-hidden="true">✓</span> Custom domains</li>
+              <li><span class="check" aria-hidden="true">✓</span> Team collaboration (10)</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary plan-btn">Choose Pro</a>
+          </article>
+
+          <article class="pricing-card" data-reveal data-reveal-delay="3">
+            <div class="plan-header">
+              <p class="plan-name">Premium</p>
+              <div class="plan-price">
+                <span class="price-currency">$</span>
+                <span class="price-amount" data-monthly="79" data-annual="63">79</span>
+                <span class="price-period">/mo</span>
+              </div>
+              <p class="plan-tagline">Enterprise-grade for large-scale operations.</p>
+            </div>
+            <ul class="plan-features" role="list">
+              <li><span class="check" aria-hidden="true">✓</span> Unlimited Everything</li>
+              <li><span class="check" aria-hidden="true">✓</span> 500GB Storage</li>
+              <li><span class="check" aria-hidden="true">✓</span> 24/7 dedicated support</li>
+              <li><span class="check" aria-hidden="true">✓</span> Custom analytics &amp; reports</li>
+              <li><span class="check" aria-hidden="true">✓</span> Multi-region deployment</li>
+              <li><span class="check" aria-hidden="true">✓</span> Unlimited team members</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline plan-btn">Choose Premium</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="section-container">
+        <div class="section-header" data-reveal>
+          <p class="section-eyebrow">Testimonials</p>
+          <h2 class="section-title" id="testimonials-heading">Loved by builders worldwide.</h2>
+          <p class="section-desc">Don't take our word for it — here's what people who use Nexus every day have to say.</p>
+        </div>
+
+        <div class="testimonials-grid">
+
+          <blockquote class="testimonial-card" data-reveal data-reveal-delay="1">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"Nexus cut our deployment time from 40 minutes to under 2 seconds. I'm not exaggerating — our whole engineering culture changed. We ship 10× faster now."</p>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">S</div>
+              <div class="author-info">
+                <cite class="author-name">Sarah Chen</cite>
+                <span class="author-role">CTO, Luminary Labs</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card testimonial-card--accent" data-reveal data-reveal-delay="2">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"The real-time collaboration alone is worth every penny. Our remote team finally feels like they're in the same room. We haven't touched another platform since."</p>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">M</div>
+              <div class="author-info">
+                <cite class="author-name">Marcus Rodriguez</cite>
+                <span class="author-role">Lead Engineer, Drift &amp; Co.</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card" data-reveal data-reveal-delay="3">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"We evaluated 12 platforms before choosing Nexus. The security posture and SOC 2 compliance sealed the deal. Our InfoSec team gave it a standing ovation."</p>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">A</div>
+              <div class="author-info">
+                <cite class="author-name">Aisha Patel</cite>
+                <span class="author-role">VP Engineering, Stackframe</span>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== CONTACT =================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="section-container">
+        <div class="contact-grid">
+
+          <div class="contact-info" data-reveal>
+            <p class="section-eyebrow">Contact</p>
+            <h2 class="section-title" id="contact-heading">Let's talk.</h2>
+            <p class="contact-desc">Have a question, want a demo, or just want to say hi? We're a message away. Typical response time: under 2 hours.</p>
+            <ul class="contact-details" role="list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                hello@nexus.app
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                San Francisco, CA
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form-wrap" data-reveal data-reveal-delay="1">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="cname">Full Name</label>
+                  <input class="form-input" type="text" id="cname" name="name" placeholder="Jane Smith" required autocomplete="name" />
+                  <span class="form-error" id="nameError" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cemail">Email Address</label>
+                  <input class="form-input" type="email" id="cemail" name="email" placeholder="jane@company.com" required autocomplete="email" />
+                  <span class="form-error" id="emailError" role="alert"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cmessage">Message</label>
+                <textarea class="form-input form-textarea" id="cmessage" name="message" placeholder="Tell us about your project..." required rows="5"></textarea>
+                <span class="form-error" id="messageError" role="alert"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                <span class="btn-text">Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+              </button>
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo" aria-label="Nexus home">
+          <span class="logo-icon" aria-hidden="true">⬡</span>Nexus
+        </a>
+        <p class="footer-tagline">Build without limits. Ship without fear.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Twitter / X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h3 class="footer-col-title">Product</h3>
+          <ul role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col-title">Company</h3>
+          <ul role="list">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col-title">Legal</h3>
+          <ul role="list">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Nexus Inc. All rights reserved.</p>
+      <p>Made with <span aria-label="love">♥</span> for developers everywhere.</p>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
